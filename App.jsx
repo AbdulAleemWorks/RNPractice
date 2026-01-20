@@ -1,7 +1,7 @@
 import { StatusBar, StyleSheet, useColorScheme } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 
-import RootNavigator from './navigation/RootNavigator'
+import RootNavigator from './src/navigation/RootNavigator'
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';

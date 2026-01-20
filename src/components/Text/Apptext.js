@@ -1,6 +1,6 @@
 import React from 'react';
 import { Text } from 'react-native';
-import { Fonts } from '../Theme/Fonts';
+import { Fonts } from '../../Theme/Fonts';
 
 const AppText = ({ children, style, bold }) => {
   return (

@@ -1,19 +1,18 @@
 import React from 'react';
 import {
   View,
-  Text,
   StyleSheet,
   ScrollView,
   Image,
   TouchableOpacity,
   TextInput,
 } from 'react-native';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
-import AppText from '../components/Apptext'
+import Wrapper from '../components/Wrapper/Wrapper';
+import AppText from '../components/Text/Apptext'
 
 const HomeScreen = () => {
   return (
-    <SafeAreaProvider>
+    <Wrapper>
       <ScrollView style={styles.container}>
 
         {/* Search Bar */}
@@ -96,7 +95,7 @@ const HomeScreen = () => {
         </ScrollView>
 
       </ScrollView>
-    </SafeAreaProvider>
+    </Wrapper>
 
   );
 };
@@ -160,9 +159,7 @@ const flashSale = [
 
 const styles = StyleSheet.create({
   container: {
-    marginTop:50,
     flex: 1,
-    backgroundColor: '#FFF6D5',
   },
 
   searchBar: {
