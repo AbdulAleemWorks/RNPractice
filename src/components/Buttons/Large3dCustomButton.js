@@ -15,8 +15,8 @@ const Large3dCustomButton = ({
   title,
   width = 100,
   height = 100,
-  buttonColor = '#f7bb5b',
-  shadowColor = '#c49a4b',
+  buttonColor = '#82b582',
+  shadowColor = '#273627',
   textColor = '#000',
 }) => {
   const isPressed = useSharedValue(false);
