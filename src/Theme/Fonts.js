@@ -1,4 +1,4 @@
 export const Fonts = {
-  regular: 'Academy Engraved LET',
+  regular: 'Poppins',
   bold: 'Poppins-Bold',
 };
